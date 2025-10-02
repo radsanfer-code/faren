@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آزمایشگاه واکنش‌پذیری سدیم - Sodium Reactivity Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧪 آزمایشگاه واکنش‌پذیری سدیم</h1>
+            <p class="subtitle">Sodium Reactivity Interactive Lab</p>
+        </header>
+
+        <div class="lab-container">
+            <!-- Control Panel -->
+            <div class="control-panel">
+                <h2>🎮 کنترل‌های آزمایش</h2>
+                
+                <div class="control-group">
+                    <h3>انتخاب ماده واکنش‌دهنده:</h3>
+                    <div class="button-grid">
+                        <button class="reactant-btn" data-reactant="water">
+                            💧 آب (Water)
+                        </button>
+                        <button class="reactant-btn" data-reactant="oxygen">
+                            🌫️ اکسیژن (Oxygen)
+                        </button>
+                        <button class="reactant-btn" data-reactant="chlorine">
+                            ☁️ کلر (Chlorine)
+                        </button>
+                        <button class="reactant-btn" data-reactant="alcohol">
+                            🍷 الکل (Alcohol)
+                        </button>
+                        <button class="reactant-btn" data-reactant="acid">
+                            ⚗️ اسید (Acid)
+                        </button>
+                        <button class="reactant-btn" data-reactant="ice">
+                            🧊 یخ (Ice)
+                        </button>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <h3>مقدار سدیم:</h3>
+                    <input type="range" id="sodium-amount" min="1" max="10" value="5">
+                    <span id="sodium-value">5</span> گرم
+                </div>
+
+                <div class="control-group">
+                    <h3>دمای محیط:</h3>
+                    <input type="range" id="temperature" min="0" max="100" value="25">
+                    <span id="temp-value">25</span> °C
+                </div>
+
+                <button id="start-reaction" class="start-btn">🔥 شروع واکنش</button>
+                <button id="reset" class="reset-btn">🔄 ریست آزمایش</button>
+
+                <div class="safety-warning">
+                    ⚠️ <strong>هشدار ایمنی:</strong>
+                    <p>سدیم بسیار واکنش‌پذیر است. این شبیه‌سازی برای مقاصد آموزشی است.</p>
+                </div>
+            </div>
+
+            <!-- Lab Display -->
+            <div class="lab-display">
+                <div class="experiment-area" id="experiment-area">
+                    <div class="sodium-container" id="sodium-container">
+                        <div class="sodium" id="sodium">
+                            Na
+                        </div>
+                    </div>
+                    
+                    <div class="reactant-container" id="reactant-container">
+                        <div class="reactant-placeholder">
+                            انتخاب کنید یک ماده
+                        </div>
+                    </div>
+
+                    <div class="particles" id="particles"></div>
+                    <div class="flames" id="flames"></div>
+                    <div class="bubbles" id="bubbles"></div>
+                </div>
+
+                <div class="reaction-info" id="reaction-info">
+                    <h3>📊 اطلاعات واکنش</h3>
+                    <div id="info-content">
+                        <p>لطفاً یک ماده واکنش‌دهنده انتخاب کنید</p>
+                    </div>
+                </div>
+
+                <div class="observation-log">
+                    <h3>📝 یادداشت مشاهدات</h3>
+                    <div id="log-content"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Information Panel -->
+        <div class="info-panel">
+            <h2>📚 اطلاعات علمی سدیم</h2>
+            <div class="info-cards">
+                <div class="info-card">
+                    <h3>🔬 خواص فیزیکی</h3>
+                    <ul>
+                        <li>عدد اتمی: 11</li>
+                        <li>نماد: Na</li>
+                        <li>نقطه ذوب: 97.72 °C</li>
+                        <li>نقطه جوش: 883 °C</li>
+                        <li>چگالی: 0.968 g/cm³</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3>⚡ خواص شیمیایی</h3>
+                    <ul>
+                        <li>فلز قلیایی بسیار فعال</li>
+                        <li>یک الکترون ظرفیت</li>
+                        <li>تمایل بالا برای از دست دادن الکترون</li>
+                        <li>نگهداری در نفت یا گاز بی‌اثر</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3>🔥 واکنش‌پذیری</h3>
+                    <ul>
+                        <li>واکنش شدید با آب</li>
+                        <li>اکسیداسیون سریع در هوا</li>
+                        <li>تولید شعله زرد در آتش</li>
+                        <li>آزاد کردن گاز هیدروژن</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>ساخته شده برای آموزش شیمی تعاملی | Interactive Chemistry Education</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
